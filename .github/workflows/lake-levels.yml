@@ -1,0 +1,39 @@
+# Reads the newest official lake levels and commits the data. Cloudflare then rebuilds and publishes the site.
+# If something else was pushed meanwhile, it starts over from the new main.
+name: Update lake levels
+on:
+  schedule:
+    - cron: '23 3,9,12,16,20 * * *'   # GitHub often starts scheduled jobs hours late, so there are several a day; a run with nothing new commits nothing
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build/update.py, build/sources.py, .github/workflows/lake-levels.yml]
+permissions:
+  contents: write
+concurrency:
+  group: lake-levels
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Read levels, check that the site builds, and commit
+        run: |
+          git config user.name "lake-levels-bot"
+          git config user.email "lake-levels-bot@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 build/update.py
+            python3 build/build.py && python3 build/check.py
+            git add data/recent.json data/extra.json
+            if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+            git commit -qm "Update lake levels"
+            git push -q origin HEAD:main && exit 0
+            sleep 20
+          done
+          exit 1

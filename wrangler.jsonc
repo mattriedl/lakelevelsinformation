@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers, static assets only. Build command: python3 build/build.py   Deploy command: npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lakelevelsinformation",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" }
+}
