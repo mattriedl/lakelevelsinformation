@@ -22,7 +22,16 @@ for f in files:
         except ValueError: E('broken structured data')
     body = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', s, flags=re.S); txt = html.unescape(re.sub(r'<[^>]+>', ' ', body))
     if re.search(r'\bNone\b(?! (today|right now))|\bnan\b|\binf\b|\{\w+|undefined|&(lt|amp|rsquo);|chr\(', txt): E('leftover code: ' + re.search(r'.{30}(\bNone\b(?! (today|right now))|\bnan\b|\binf\b|\{\w+|undefined|&(lt|amp|rsquo);|chr\().{20}', ' ' * 30 + txt + ' ' * 30)[0])
-    if re.search(r'\b(\w+) \1\b(?<!that that)(?<!had had)', re.sub(r'\s+', ' ', ' '.join(re.findall(r'<(?:p|li|dd)[^>]*>([^<]+)', body)))) and p.startswith('/guides'): E('doubled word')
+    if re.search(r'\b(\w+) \1\b(?<!that that)(?<!had had)', re.sub(r'\s+', ' ', ' '.join(re.findall(r'<(?:p|li|dd)[^>]*>([^<]+)', body)))) and p.startswith(('/guides', '/blog')): E('doubled word')
+    if p.startswith('/blog/') and p != '/blog/':          # house rules for articles
+        art = re.search(r'<article.*?</article>', s, re.S)[0]
+        if len(re.findall(r'<h2 id', art)) < 4: E('article needs at least 4 sections for its table of contents')
+        if len(re.findall('<details', art)) < 3: E('article needs an FAQ with at least 3 questions')
+        if len(set(re.findall(r'href="(/[^"]+)"', art))) < 3: E('article needs at least 3 internal links')
+        if len(re.findall(r'href="https?://', art)) < 2: E('article needs at least 2 sources')
+        if '{{' in s: E('unfilled number')
+        if '<img' in s and '/photos/' not in s: E('photo is not stored on this site')
+        if '<figure class="photo"' in s and 'Photo: <a' not in s: E('photo without credit')
     for h in re.findall(r'href="?([^" >]+)', s): links[h].add(p)
 for h, ps in links.items():
     h = html.unescape(h)

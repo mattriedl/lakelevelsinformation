@@ -25,6 +25,10 @@ Then add `lakelevelsinformation.com` (and `www`) under the Worker's Domains. Pag
     python3 build/check.py      # titles, descriptions, links, headings, structured data
     python3 build/qa_data.py    # readings outside a lake's normal range
 
+## Add a blog post
+
+Save one file as `data/blog/<slug>.html` and push. The top of `build/blog.py` shows the format. A post with a future date stays hidden until the daily rebuild on that day. The Blog menu item and section appear with the first published post. `check.py` rejects a post without a table of contents, three questions, three internal links and two sources, or with a year in its title.
+
 ## Files
 
 - `data/lakes.json`: one line per lake: name, states, place, gauge, official full level

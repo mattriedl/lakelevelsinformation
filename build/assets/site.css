@@ -44,3 +44,4 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointe
 .code{width:100%;max-width:74ch;font:.9rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:4px;color:var(--ink);background:var(--mist);resize:vertical}
 td.n{white-space:nowrap}h1+.lead{margin-top:.55em}
 @media(max-width:640px){.chart svg{font-size:27px}}
+.photo{max-width:820px;margin:0 0 1em}.photo img{width:100%;height:auto;display:block;border-radius:4px}.post{margin-bottom:1.5em}

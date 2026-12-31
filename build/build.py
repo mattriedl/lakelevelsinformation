@@ -2,7 +2,7 @@
 Usage: python3 build/build.py"""
 import csv, hashlib, html, io, json, math, os, re, shutil, sys, time
 from datetime import date, timedelta
-import geo, guides, lakepage as P, model
+import blog, geo, guides, lakepage as P, model
 from lakepage import AND, chg, e, feet, fit, n1, n2, table
 from model import MONTHS, nice
 from states import STATES
@@ -62,6 +62,10 @@ def main():
     t0 = time.time(); L = model.load(); shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT); shell = Shell()
     shell.day = max(l.day for l in L); shell.stamp = ver(str(shell.day) + str(sum(l.now for l in L))); by = {l.slug: l for l in L}; rec = json.load(open(HERE + '/../data/recreation.json'))
     top = sorted(L, key=lambda l: (-l.vol, l.short)); alpha = sorted(L, key=lambda l: re.sub(r'^lake (of the )?', '', l.short.lower()))
+    posts = blog.load()
+    for l in L: l.posts = [(p['slug'], p['h1']) for p in posts if l.slug in p.get('lakes', [])][:4]
+    if posts and NAV[-1][1] != '/blog/': NAV.append(('Blog', '/blog/'))
+    if os.path.isdir(HERE + '/assets/photos'): shutil.copytree(HERE + '/assets/photos', OUT + '/photos')
     write('/site.css', CSS); write('/app.js', JS); write('/favicon.svg', LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '))
     write('/site.webmanifest', json.dumps(dict(name=SITE, short_name='Lake Levels', start_url='/', display='standalone', background_color='#ffffff', theme_color='#0b3c49', icons=[dict(src='/favicon.svg', sizes='any', type='image/svg+xml')])))
     if os.path.exists(HERE + '/assets/share.png'): shutil.copy(HERE + '/assets/share.png', OUT + '/share.png')
@@ -116,7 +120,7 @@ def main():
 <section><div class="w"><h2>Biggest changes this week</h2><div class="two"><div><h3>Rising</h3>{mv(rise[:7])}</div><div><h3>Falling</h3>{mv(fall[:7])}</div></div><p><a href="/rankings/">More highs, lows and records</a></p></div></section>
 <section><div class="w"><h2>Lake levels by state</h2>{stl}</div></section>
 <section><div class="w"><h2>Lakes that work together</h2><p class="prose">One operator or one river often ties a group of lakes together. These pages show each group side by side.</p><ul class="states">{"".join(f'<li><a href="/{p}/">{t}</a></li>' for p, t, *_ in SYS)}</ul></div></section>
-<section><div class="w"><h2>Make sense of the numbers</h2><ul>{"".join(f'<li><a href="/guides/{g["slug"]}/">{g["h1"]}</a>: {g["card"]}</li>' for g in guides.G)}</ul></div></section>'''
+<section><div class="w"><h2>Make sense of the numbers</h2><ul>{"".join(f'<li><a href="/guides/{g["slug"]}/">{g["h1"]}</a>: {g["card"]}</li>' for g in guides.G)}</ul></div></section>''' + (f'<section><div class="w prose"><h2>From the blog</h2>{blog.cards(posts[:4], "h3")}<p><a href="/blog/">All articles</a></p></div></section>' if posts else '')
     shell('/', 'Lake Levels Today: Current Water Levels in All 50 States', fit([f'Check today’s lake levels for {len(L)} lakes and reservoirs in all 50 states', ', updated daily from official gauges', ', with charts', ', full pool', ', history', ', weather', ', fishing', ' and boating', ' info', '.']), home,
           ld=[{'@context': 'https://schema.org', '@type': 'WebSite', 'name': SITE, 'url': BASE + '/', 'description': 'Daily water levels for lakes and reservoirs in all 50 states.'}, {'@context': 'https://schema.org', '@type': 'Organization', 'name': SITE, 'url': BASE + '/', 'logo': BASE + '/favicon.svg'}])
     shell('/states/', 'Lake Levels by State: All 50 States, Updated Daily', fit(['Pick a state to see today’s lake levels', f' for its lakes and reservoirs. {len(L)} lakes in all 50 states', ', updated daily', ' from official gauges', ', with maps', ', weekly changes', ' and history', '.']), f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; States</nav><section style="padding-top:14px"><h1>Lake levels by state</h1><p class="lead">Choose a state on the map or in the list. The number beside each state is how many of its lakes are on this site.</p></section></div><section><div class="w">{mp()}{key()}</div></section><section><div class="w"><h2>All 50 states</h2>{stl}</div></section>', crumbs=[('States', '/states/')])
@@ -149,7 +153,7 @@ def main():
         big3 = [l.short for l in sorted(ls, key=lambda l: -l.vol)[:3]]
         shell(f'/{p}/', f'{t.replace(" levels", " Levels").replace(" lake ", " Lake ").replace(" water ", " Water ").replace(" reservoir ", " Reservoir ")} Today: All {len(ls)} Lakes', fit([f'Today’s {t}', f' for all {len(ls)} lakes', f', including {AND(big3)}', ', updated daily', ', with weekly changes', ', full pool', ', records', ' and averages', '.']), b, crumbs=[('River systems', '/lake-systems/'), (t, f'/{p}/')])
     shell('/lake-systems/', 'Lake Levels by River System and Operator', fit(['Compare lake levels by river system or operator', ': TVA', ', Duke Energy', ', Corps of Engineers districts', ', the Great Lakes', ', the Colorado River', ' and more', ', updated daily', '.']), f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; River systems</nav><section style="padding-top:14px"><h1>Lake levels by river system and operator</h1><p class="lead">Water let out of one lake often ends up in the next. These pages put lakes that share a river or an operator side by side.</p><ul class="states">{cards}</ul></section></div>', crumbs=[('River systems', '/lake-systems/')])
-    guides.build(shell, L, by, table, fit)
+    guides.build(shell, L, by, table, fit); blog.build(shell, posts, by, lake_table, feet, n2)
     # ---- service files
     write('/robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
     write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{p}</loc><lastmod>{d}</lastmod></url>\n' for p, d in PAGES) + '</urlset>\n')
