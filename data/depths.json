@@ -1,0 +1,1124 @@
+{
+"aquilla-lake": [
+59.5,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/aquilla/"
+],
+"arcadia-lake": [
+47.8,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/central/arcadia"
+],
+"ba-steinhagen-lake": [
+35.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/steinhagen/"
+],
+"bardwell-lake": [
+43.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/bardwell/"
+],
+"bartlett-lake": [
+188,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=51"
+],
+"belton-lake": [
+124.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/belton/"
+],
+"benbrook-lake": [
+70.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/benbrook/"
+],
+"birch-lake": [
+52.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/birch-reservoir"
+],
+"bois-darc-lake": [
+70.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/bois_darc/"
+],
+"brady-creek-reservoir": [
+48.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/brady_creek/"
+],
+"broken-bow-lake": [
+169.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/broken-bow-lake"
+],
+"caddo-lake": [
+20.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/caddo/"
+],
+"canton-lake": [
+35.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northwest/canton"
+],
+"canyon-ferry-lake": [
+172,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=50"
+],
+"canyon-lake": [
+125.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/canyon/"
+],
+"cedar-creek-lake": [
+53.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/cedar_creek/"
+],
+"champion-creek-reservoir": [
+28.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/champion_creek/"
+],
+"choke-canyon-reservoir": [
+95.5,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/choke_canyon/"
+],
+"clarks-hill-lake": [
+139,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/thurmond/description.html"
+],
+"coleto-creek-reservoir": [
+46.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/coleto_creek/"
+],
+"copan-lake": [
+33.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/copan-lake"
+],
+"eagle-mountain-lake": [
+47.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/eagle_mountain/"
+],
+"el-vado-lake": [
+167,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=96"
+],
+"ev-spence-reservoir": [
+108.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/spence/"
+],
+"falcon-lake": [
+110.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/falcon/"
+],
+"fish-lake": [
+28,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=104"
+],
+"fort-cobb-reservoir": [
+50.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/fort-cobb-reservoir"
+],
+"fort-gibson-lake": [
+60.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/fort-gibson"
+],
+"fort-phantom-hill-reservoir": [
+66.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/fort_phantom/"
+],
+"fort-supply-lake": [
+32.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northwest/fort-supply"
+],
+"foss-reservoir": [
+89.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northwest/foss-lake"
+],
+"gerber-reservoir": [
+63,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=73"
+],
+"grand-lake-o-the-cherokees": [
+133.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/grand-lake"
+],
+"granger-lake": [
+50.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/granger/"
+],
+"grapevine-lake": [
+65.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/grapevine/"
+],
+"great-salt-lake": [
+33,
+"max",
+"Utah Geological Survey",
+"https://geology.utah.gov/popular/great-salt-lake/"
+],
+"great-salt-plains-lake": [
+16.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northwest/great-salt-plains"
+],
+"greenbelt-lake": [
+84.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/greenbelt/"
+],
+"halbert-lake": [
+18.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/halbert/"
+],
+"heyburn-lake": [
+31.8,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/heyburn-lake"
+],
+"hords-creek-lake": [
+39.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/hords_creek/"
+],
+"houston-county-lake": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/houston_county/"
+],
+"howard-prairie-lake": [
+88,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=124"
+],
+"hubbard-creek-reservoir": [
+60.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/hubbard_creek/"
+],
+"hugo-lake": [
+51.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/hugo-lake"
+],
+"hulah-lake": [
+20.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/hulah-lake"
+],
+"inks-lake": [
+60.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/inks/"
+],
+"jim-chapman-lake": [
+55.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/cooper/"
+],
+"joe-pool-lake": [
+75.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/joe_pool/"
+],
+"kaw-lake": [
+74.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/kaw-lake"
+],
+"keystone-lake": [
+73.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/keystone-lake"
+],
+"lake-abilene": [
+25.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/abilene/"
+],
+"lake-alan-henry": [
+100.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/alan_henry/"
+],
+"lake-amistad": [
+217.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/amistad/"
+],
+"lake-amon-g-carter": [
+50.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/amon_carter/"
+],
+"lake-arlington": [
+51.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/arlington/"
+],
+"lake-arrowhead": [
+45.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/arrowhead/"
+],
+"lake-athens": [
+50.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/athens/"
+],
+"lake-austin": [
+75.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/austin/"
+],
+"lake-bob-sandlin": [
+65.6,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/bob_sandlin/"
+],
+"lake-bridgeport": [
+85.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/bridgeport/"
+],
+"lake-brownwood": [
+95.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/brownwood/"
+],
+"lake-buchanan": [
+132.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/buchanan/"
+],
+"lake-casitas": [
+261,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=276"
+],
+"lake-champlain": [
+400,
+"max",
+"Lake Champlain Basin Program",
+"https://www.lcbp.org/about-the-basin/facts/"
+],
+"lake-chelan": [
+1486,
+"max",
+"History.com",
+"https://www.history.com/articles/deepest-lakes-united-states"
+],
+"lake-cisco": [
+70.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/cisco/"
+],
+"lake-coleman": [
+48.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/coleman/"
+],
+"lake-colorado-city": [
+51.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/colorado_city/"
+],
+"lake-corpus-christi": [
+60.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/corpus_christi/"
+],
+"lake-crook": [
+24.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/crook/"
+],
+"lake-cypress-springs": [
+56.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/cypress_springs/"
+],
+"lake-ellsworth": [
+54.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/ellsworth-lake"
+],
+"lake-erie": [
+210,
+"max",
+"Environmental Protection Agency",
+"https://www.epa.gov/greatlakes/physical-features-great-lakes"
+],
+"lake-eucha": [
+83.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/eucha"
+],
+"lake-eufaula": [
+90.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/eufaula"
+],
+"lake-fork": [
+70.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/fork/"
+],
+"lake-fuqua": [
+37.4,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/fuqua-lake"
+],
+"lake-georgetown": [
+85.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/georgetown/"
+],
+"lake-graham": [
+45.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/graham/"
+],
+"lake-granbury": [
+75.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/granbury/"
+],
+"lake-granby": [
+223,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=291"
+],
+"lake-greenwood": [
+69,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/greenwood/description.html"
+],
+"lake-hartwell": [
+185,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/hartwell/description.html"
+],
+"lake-havasu": [
+80,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=207"
+],
+"lake-hefner": [
+76.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/central/hefner"
+],
+"lake-houston": [
+45.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/houston/"
+],
+"lake-hudson": [
+65.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/hudson"
+],
+"lake-humphreys": [
+40.4,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/humphreys"
+],
+"lake-huron": [
+750,
+"max",
+"Environmental Protection Agency",
+"https://www.epa.gov/greatlakes/physical-features-great-lakes"
+],
+"lake-jacksonville": [
+62.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/jacksonville/"
+],
+"lake-jb-thomas": [
+61.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/j_b_thomas/"
+],
+"lake-jocassee": [
+351,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/jocassee/description.html"
+],
+"lake-kemp": [
+53.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/kemp/"
+],
+"lake-keowee": [
+155,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/keowee/description.html"
+],
+"lake-kickapoo": [
+48.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/kickapoo/"
+],
+"lake-kirby": [
+16.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/kirby/"
+],
+"lake-lavon": [
+59.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/lavon/"
+],
+"lake-lawtonka": [
+58.4,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/lawtonka"
+],
+"lake-lbj": [
+90.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/lbj/"
+],
+"lake-leon": [
+55.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/leon/"
+],
+"lake-limestone": [
+43.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/limestone/"
+],
+"lake-livingston": [
+77.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/livingston/"
+],
+"lake-marble-falls": [
+60.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/marble_falls/"
+],
+"lake-marion-sc": [
+77,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/marion/description.html"
+],
+"lake-martin": [
+155,
+"dam",
+"Encyclopedia of Alabama",
+"https://encyclopediaofalabama.org/article/lake-martin/"
+],
+"lake-mead": [
+576,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=122"
+],
+"lake-meredith": [
+127.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/meredith/"
+],
+"lake-mexia": [
+20.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/mexia/"
+],
+"lake-michigan": [
+925,
+"max",
+"Environmental Protection Agency",
+"https://www.epa.gov/greatlakes/physical-features-great-lakes"
+],
+"lake-mineral-wells": [
+30.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/mineral_wells/"
+],
+"lake-moultrie": [
+75,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/moultrie/description.html"
+],
+"lake-murray": [
+200,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/murray/description.html"
+],
+"lake-nacogdoches": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/nacogdoches/"
+],
+"lake-nasworthy": [
+29.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/nasworthy/"
+],
+"lake-nocona": [
+80.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/nocona/"
+],
+"lake-o-the-pines": [
+49.5,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/lop/"
+],
+"lake-of-the-arbuckles": [
+82.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/arbuckle"
+],
+"lake-oh-ivie": [
+119.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/o_h_ivie/"
+],
+"lake-okeechobee": [
+9,
+"avg",
+"Florida Fish and Wildlife Conservation Commission",
+"https://myfwc.com/fishing/freshwater/sites-forecasts/s/lake-okeechobee/"
+],
+"lake-ontario": [
+802,
+"max",
+"Environmental Protection Agency",
+"https://www.epa.gov/greatlakes/physical-features-great-lakes"
+],
+"lake-overholser": [
+16.9,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/central/overholser"
+],
+"lake-palestine": [
+58.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/palestine/"
+],
+"lake-palo-pinto": [
+47.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/palo_pinto/"
+],
+"lake-pat-cleburne": [
+64.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/pat_cleburne/"
+],
+"lake-pend-oreille": [
+1150,
+"max",
+"National Park Service",
+"https://nps.gov/places/lake-pend-oreille.htm"
+],
+"lake-powell": [
+561,
+"dam",
+"National Park Service",
+"https://www.nps.gov/glca/faqs.htm"
+],
+"lake-ray-hubbard": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/ray_hubbard/"
+],
+"lake-richard-b-russell": [
+167,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/russell/description.html"
+],
+"lake-somerville": [
+38.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/somerville/"
+],
+"lake-stamford": [
+36.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/stamford/"
+],
+"lake-stanley-draper": [
+93.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/central/stanley-draper"
+],
+"lake-striker": [
+35.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/striker/"
+],
+"lake-sulphur-springs": [
+28.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/sulphur_springs/"
+],
+"lake-superior": [
+1332,
+"max",
+"Environmental Protection Agency",
+"https://www.epa.gov/greatlakes/physical-features-great-lakes"
+],
+"lake-sweetwater": [
+45.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/sweetwater/"
+],
+"lake-tahoe": [
+1645,
+"max",
+"History.com",
+"https://www.history.com/articles/deepest-lakes-united-states"
+],
+"lake-tawakoni": [
+70.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/tawakoni/"
+],
+"lake-tenkiller": [
+132.7,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/tenkiller"
+],
+"lake-texana": [
+58.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/texana/"
+],
+"lake-texoma": [
+100.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/texoma/"
+],
+"lake-thunderbird": [
+58.0,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/central/thunderbird"
+],
+"lake-travis": [
+190.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/travis/"
+],
+"lake-tyler": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/tyler/"
+],
+"lake-waco": [
+90.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/waco/"
+],
+"lake-washington": [
+214,
+"max",
+"King County",
+"https://green2.kingcounty.gov/lakes/LakeWashington.aspx"
+],
+"lake-waxahachie": [
+48.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/waxahachie/"
+],
+"lake-weatherford": [
+39.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/weatherford/"
+],
+"lake-whitney": [
+108.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/whitney/"
+],
+"lake-worth": [
+22.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/worth/"
+],
+"lake-wylie": [
+94,
+"max",
+"South Carolina Department of Natural Resources",
+"https://dnr.sc.gov/lakes/wylie/description.html"
+],
+"lewis-smith-lake": [
+264,
+"dam",
+"Encyclopedia of Alabama",
+"https://encyclopediaofalabama.org/article/lewis-smith-dam-and-lake/"
+],
+"lewisville-lake": [
+67.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/lewisville/"
+],
+"lost-creek-reservoir-tx": [
+60.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/lost_creek/"
+],
+"mackenzie-reservoir": [
+150.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/mackenzie/"
+],
+"martin-lake": [
+35.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/martin_creek/"
+],
+"medina-lake": [
+152.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/medina/"
+],
+"millers-creek-reservoir": [
+46.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/millers/"
+],
+"millerton-lake": [
+293,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=133"
+],
+"monticello-reservoir-tx": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/monticello/"
+],
+"moss-lake": [
+68.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/moss/"
+],
+"murvaul-lake": [
+36.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/murvaul/"
+],
+"navarro-mills-lake": [
+49.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/navarro/"
+],
+"oak-creek-reservoir": [
+51.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/oak_creek/"
+],
+"oc-fisher-lake": [
+58.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/o_c_fisher/"
+],
+"oologah-lake": [
+72.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/oologah-lake"
+],
+"palo-duro-reservoir": [
+77.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/palo_duro/"
+],
+"pat-mayse-lake": [
+55.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/pat_mayse/"
+],
+"pathfinder-reservoir": [
+192,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=212"
+],
+"pine-creek-lake": [
+57.4,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/pine-creek-lake"
+],
+"possum-kingdom-lake": [
+145.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/possum_kingdom/"
+],
+"proctor-lake": [
+34.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/proctor/"
+],
+"ray-roberts-lake": [
+106.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/ray_roberts/"
+],
+"red-bluff-reservoir": [
+77.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/red_bluff/"
+],
+"richland-chambers-reservoir": [
+75.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/richland_chambers/"
+],
+"robert-s-kerr-reservoir": [
+52.5,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/robert-s-kerr"
+],
+"sam-rayburn-reservoir": [
+80.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/sam_rayburn/"
+],
+"sardis-lake-ok": [
+55.2,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southeast/sardis-lake"
+],
+"shasta-lake": [
+522,
+"dam",
+"Bureau of Reclamation",
+"https://www.usbr.gov/projects/index.php?id=241"
+],
+"stillhouse-hollow-lake": [
+107.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/stillhouse_hollow/"
+],
+"toledo-bend-reservoir": [
+110.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/toledo_bend/"
+],
+"tom-steed-lake": [
+23.6,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/tom-steed"
+],
+"twin-buttes-reservoir": [
+46.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/twin_buttes/"
+],
+"waurika-lake": [
+52.1,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/southwest/waurika-lake"
+],
+"webbers-falls-reservoir": [
+54.1,
+"max",
+"Oklahoma Department of Wildlife Conservation",
+"https://www.wildlifedepartment.com/fishing/wheretofish/northeast/webbers-falls"
+],
+"white-river-reservoir": [
+65.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/white_river/"
+],
+"wright-patman-lake": [
+40.0,
+"max",
+"Texas Parks and Wildlife",
+"https://tpwd.texas.gov/fishboat/fish/recreational/lakes/wright_patman/"
+]
+}

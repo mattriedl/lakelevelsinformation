@@ -113,7 +113,8 @@ def load():
     J = lambda f: json.load(open(D + f, encoding='utf-8')); fa, re_, ex, gu = J('facts.json'), J('recent.json'), J('extra.json'), J('tva_guide.json')
     L = [Lake(r, fa.get(r['slug'], {}), re_[r['slug']], ex.get(r['slug'], {}), gu.get(r['slug'])) for r in J('lakes.json')]
     n = Counter(l.short for l in L)
-    for l in L: l.twin = n[l.short] > 1
+    dp = J('depths.json')
+    for l in L: l.twin = n[l.short] > 1; l.depth = dp.get(l.slug)
     return L
 
 

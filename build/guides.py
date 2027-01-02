@@ -59,11 +59,15 @@ G = [
 ]
 
 
+import guides2
+G += guides2.G
+
+
 def build(shell, L, by, table, fit):
     e = html.escape; N = ' class="n"'
     class B:
         def __call__(s, k): return by[k]
-    b = B(); from model import MONTHS
+    b = B(); b.by = by; b.L = L; b.table = table; from model import MONTHS
     sw = sorted([l for l in L if l.season and l.season[2] >= 15 and l.vol >= 40 and l.k in ('tva', 'corps')], key=lambda l: -l.season[2])[:12]
     b.swing = table([('Lake', ''), ('Swing (ft)', N), ('Highest month', ''), ('Lowest month', '')], [f'<tr><th scope="row"><a href="/lakes/{l.slug}/">{e(l.short)}</a> <small>{", ".join(l.states)}</small></th><td{N}>{l.season[2]:.0f}</td><td>{MONTHS[l.season[0]]}</td><td>{MONTHS[l.season[1]]}</td></tr>' for l in sw])
     for g in G:
@@ -71,8 +75,8 @@ def build(shell, L, by, table, fit):
         toc = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body))
         q = ''.join(f'<details><summary>{e(a)}</summary><p>{e(c)}</p></details>' for a, c in g['faq'])
         shell(f'/guides/{g["slug"]}/', g['title'], fit(g['desc']), f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; {g["h1"]}</nav><section style="padding-top:14px"><h1>{g["h1"]}</h1><nav class="toc" style="margin:1em 0;padding:12px 16px" aria-label="On this page"><ul>{toc}<li><a href="#faq">Questions</a></li></ul></nav><article class="prose">{body}<h2 id="faq">Questions</h2>{q}</article></section><section><h2>More guides</h2><ul>{others}</ul></section></div>', crumbs=[('Guides', '/guides/'), (g['h1'], f'/guides/{g["slug"]}/')],
-              ld=[{'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'], 'url': shell.url(f'/guides/{g["slug"]}/'), 'author': {'@type': 'Organization', 'name': 'Lake Levels Information'}, 'publisher': {'@type': 'Organization', 'name': 'Lake Levels Information'}, 'image': shell.url('/share.png'), 'datePublished': '2026-12-30', 'dateModified': '2026-12-30'}, {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': c}} for a, c in g['faq']]}], day='2026-12-30')
-    shell('/guides/', 'Lake Level Guides: Full Pool, Drawdowns, Boating & Fishing', fit(['Short guides to lake levels', ': what full pool means', ', how levels are measured', ', why lakes drop in winter', ', and how to boat and fish when the water changes', ' from week to week', '.']), '<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; Guides</nav><section style="padding-top:14px"><h1>Lake level guides</h1><p class="lead">Plain answers to the questions people ask when they look up a lake level.</p>' + ''.join(f'<h2><a href="/guides/{g["slug"]}/">{g["h1"]}</a></h2><p>{g["card"]}</p>' for g in G) + '</section></div>', crumbs=[('Guides', '/guides/')], day='2026-12-30')
+              ld=[{'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'], 'url': shell.url(f'/guides/{g["slug"]}/'), 'author': {'@type': 'Organization', 'name': 'Lake Levels Information'}, 'publisher': {'@type': 'Organization', 'name': 'Lake Levels Information'}, 'image': shell.url('/share.png'), 'datePublished': g.get('date', '2026-12-30'), 'dateModified': g.get('date', '2026-12-30')}, {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': c}} for a, c in g['faq']]}], day=g.get('date', '2026-12-30'))
+    shell('/guides/', 'Lake Level Guides: Full Pool, Drawdowns, Boating & Fishing', fit(['Short guides to lake levels', ': what full pool means', ', how levels are measured', ', why lakes drop in winter', ', and how to boat and fish when the water changes', ' from week to week', '.']), '<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; Guides</nav><section style="padding-top:14px"><h1>Lake level guides</h1><p class="lead">Plain answers to the questions people ask when they look up a lake level.</p>' + ''.join(f'<h2><a href="/guides/{g["slug"]}/">{g["h1"]}</a></h2><p>{g["card"]}</p>' for g in G) + '</section></div>', crumbs=[('Guides', '/guides/')], day='2027-01-01')
     import collections; c = collections.Counter(l.k for l in L)
     page = lambda p, t, d, h, body, **k: shell(p, t, fit(d), f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; {h}</nav><section class="prose" style="padding-top:14px"><h1>{h}</h1>{body}</section></div>', crumbs=[(h, p)], day='2026-12-30', **k)
     total = sum(l.n for l in L)

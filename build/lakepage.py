@@ -232,6 +232,17 @@ def outdoors(l, rec):
     o.append(f'<h3>Before you go</h3><ul>{"".join(lk)}</ul></div></section>'); return ''.join(o)
 
 
+def depth(l):
+    """(short figure, sentence) for lakes with a sourced depth, or None."""
+    if not l.depth: return None
+    v, k, who, _ = l.depth; who = ('the ' if not re.match(r'(Texas|King|History)', who) else '') + who; nm = l.short
+    if l.slug == 'great-salt-lake': now = v - (4200 - l.now); return f'About {v} feet', f'The Utah Geological Survey gives a maximum depth of about {v} feet when the surface is at 4,200 feet. At today’s level of {n1(l.now)} feet, the deepest water is closer to {now:.0f} feet.'
+    if k == 'avg': return f'{v} feet on average', f'{nm} is shallow. It averages only about {v:g} feet deep, according to {who}.'
+    s = f'{nm} is {v:,g} feet deep at its deepest point, according to {who}.' if k == 'max' else f'{nm} is about {v:,g} feet deep at the dam when it is full, according to {who}.'
+    if l.gap is not None and l.gap < -12 and not l.seasonal and v + l.gap > 15: s += f' That is for a full lake. With the water {feet(l.gap)} below full, the deepest spot is now closer to {round((v + l.gap) / 5) * 5:,.0f} feet.'
+    return (f'{v:,g} feet' if k == 'max' else f'{v:,g} feet at the dam, when full'), s
+
+
 def about(l, near):
     f = l.f; nm = e(l.short); o = [f'<section id="about"><div class="w"><h2>About {nm}</h2>']; s = []
     if f.get('dam'):
@@ -243,6 +254,7 @@ def about(l, near):
     if s: o.append(f'<p class="prose">{" ".join(s)}</p>')
     d = []
     if f.get('area'): d.append(('Surface area', f'{f["area"]:,} acres'))
+    if depth(l): d.append(('Depth' if l.depth[1] != 'max' else 'Maximum depth', depth(l)[0]))
     if f.get('storage'): d.append(('Normal storage', f'{f["storage"]:,} acre-feet'))
     if f.get('height'): d.append(('Dam height', f'{f["height"]:,} feet'))
     if f.get('length'): d.append(('Dam length', f'{f["length"]:,} feet'))
@@ -250,6 +262,7 @@ def about(l, near):
     d.append(('Location', f'{abs(l.lat):.3f}&deg; N, {abs(l.lon):.3f}&deg; W'))
     if len(d) > 1: o.append('<dl class="facts">' + ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in d) + '</dl>')
     src = ['<a href="https://nid.sec.usace.army.mil/">National Inventory of Dams</a>'] if f.get('dam') else []
+    if l.depth: src.append(f'depth from <a href="{e(l.depth[3])}">{e(l.depth[2])}</a>')
     if l.fsrc: src.append(f'full level from {e(l.fsrc)}')
     if src: o.append(f'<p class="note">Sources: {"; ".join(src)}.</p>')
     if l.slug == 'lake-ontario': o.append('<p>Since August 2026, U.S. federal agencies call this lake Lake America, under a <a href="https://www.federalregister.gov/documents/2026/09/02/2026-18020/honoring-the-american-history-of-the-great-lakes-and-renaming-lake-ontario-as-lake-america">presidential order</a>. Canada and most people around the lake still say Lake Ontario. The gauge and the readings are the same.</p>')
@@ -273,6 +286,7 @@ def faq(l):
     elif l.vs is not None and l.vs >= 2.5: q.append((f'Why is {nm} so high right now?', f'{nm} is {feet(l.vs)} above its average for the date' + (f' and {"rose" if l.d30 > 0 else "fell"} {feet(l.d30)} in the past 30 days' if l.d30 is not None and abs(l.d30) >= .5 else '') + '. Lakes run high after heavy rain or snowmelt, or when the dam holds water back to protect the river below.'))
     elif l.season and l.season[2] >= 5 and l.vs is not None and l.now < min(m["avg"] for m in l.mon if m) + l.season[2] * .35: q.append((f'Why is {nm} low right now?', f'It is mostly the season. {nm} is usually lowest around {MONTHS[l.season[1]]} and highest around {MONTHS[l.season[0]]}, and today&rsquo;s level is close to the average for the date.'))
     if l.n > 1500: q.append((f'What is the lowest level ever recorded at {nm}?', f'The lowest daily level in this record, which starts in {l.start.year}, is {n2(l.rec_lo[0])} feet on {nice(l.rec_lo[1])}. The highest is {n2(l.rec_hi[0])} feet on {nice(l.rec_hi[1])}.'))
+    if depth(l): q.append((f'How deep is {nm}?', depth(l)[1]))
     if l.season and l.season[2] >= .8: q.append((f'When is {nm} highest and lowest?', f'On average it is highest in {MONTHS[l.season[0]]} and lowest in {MONTHS[l.season[1]]}, with about {feet(l.season[2])} between the two.'))
     if l.x.get('temp'): q.append((f'What is the water temperature at {nm}?', f'The gauge at the lake last read about {l.x["temp"][0]} degrees Fahrenheit. Shallow coves can be warmer or colder.'))
     q.append((f'How often is the {nm} level updated?', f'This page is rebuilt every day from {SRC[l.k][0]} readings. The newest one shown is from {nice(l.day)}.'))
