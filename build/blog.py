@@ -17,6 +17,7 @@ MAIN = ('title', 'h1', 'desc', 'date', 'card')
 
 
 def load(today=None):
+    if os.environ.get('ALL_POSTS'): today = date(2099, 1, 1)      # preview every scheduled post
     today = today or datetime.now(ZoneInfo('America/Los_Angeles')).date(); out = []
     for f in glob.glob(DIR + '/*.html'):
         s = open(f, encoding='utf-8').read(); m = re.match(r'\s*<!--(\{.*?\})-->', s, re.S)
@@ -56,13 +57,13 @@ def build(shell, posts, by, lake_table, feet, n2):
             i = re.sub(r'[^a-z0-9]+', '-', html.unescape(re.sub('<[^>]+>', '', m[1])).lower()).strip('-')[:50]; ids.add(i); return f'<h2 id="{i}">{m[1]}</h2>'
         body = re.sub(r'<h2>(.*?)</h2>', anchor, fill(p['body'], by, lake_table, feet, n2)); u = f'/blog/{p["slug"]}/'; ph = p.get('photo')
         toc = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body))
-        fig = f'<figure class="photo"><img src="{e(ph["src"])}" alt="{e(ph["alt"])}" width="{ph["w"]}" height="{ph["h"]}"><figcaption>Photo: <a href="{e(ph["url"])}">{e(ph["credit"])}</a>, {e(ph["license"])}</figcaption></figure>' if ph else ''
+        fig = f'<figure class="photo"><img src="{e(ph["src"])}" alt="{e(ph["alt"])}" width="{ph["w"]}" height="{ph["h"]}"><figcaption>{e(ph["cap"]) + " " if ph.get("cap") else ""}Photo: <a href="{e(ph["url"])}">{e(ph["credit"])}</a>, {e(ph["license"])}</figcaption></figure>' if ph else ''
         qa = [(html.unescape(q), html.unescape(re.sub('<[^>]+>', '', a)).strip()) for q, a in re.findall(r'<details[^>]*><summary>(.*?)</summary>(.*?)</details>', body, re.S)]
         near = [by[s] for s in p.get('lakes', []) if s in by]; mod = max([p['date']] + ([max(l.day for l in near).isoformat()] if '{{' in p['body'] and near else []))
         rel = sorted((o for o in posts if o is not p), key=lambda o: -len(set(o.get('lakes', [])) & set(p.get('lakes', []))))[:4]
         ld = [{'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': p['h1'], 'description': p['desc'], 'url': shell.url(u), 'datePublished': p['date'], 'dateModified': mod, 'author': org, 'publisher': org, 'image': shell.url(ph['src'] if ph else '/share.png')}]
         if qa: ld.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa]})
         shell(u, p['title'], p['desc'], f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; {e(p["h1"])}</nav><section style="padding-top:14px"><h1>{e(p["h1"])}</h1><p class="note">Published {nice(p["day"])}{". Lake levels on this page update every day" if "{{" in p["body"] else ""}.</p>{fig}<nav class="toc" style="margin:1em 0;padding:12px 16px" aria-label="On this page"><ul>{toc}</ul></nav><article class="prose post">{body}</article></section>'
-              + (f'<section><h2>Lakes in this article</h2>{lake_table(near, True, False)}</section>' if near else '') + (f'<section><h2>More from the blog</h2><ul>{"".join(f"<li><a href={chr(34)}/blog/{o["slug"]}/{chr(34)}>{e(o["h1"])}</a></li>" for o in rel)}</ul></section>' if rel else '') + '</div>',
+              + (f'<section><h2>Lakes in this article</h2>{lake_table(near, True, False)}</section>' if near and '{{table' not in p['body'] else '') + (f'<section><h2>More from the blog</h2><ul>{"".join(f"<li><a href={chr(34)}/blog/{o["slug"]}/{chr(34)}>{e(o["h1"])}</a></li>" for o in rel)}</ul></section>' if rel else '') + '</div>',
               crumbs=[('Blog', '/blog/'), (p['h1'], u)], ld=ld, day=mod)
     shell('/blog/', 'Lake Levels Blog: Droughts, Drawdowns, Records & Fishing', 'Articles about lakes and reservoirs across the country: why levels rise and fall, records set by drought and flood, drowned towns, and fishing and boating.', f'<div class="w"><nav class="crumb"><a href="/">Lake levels</a> &rsaquo; Blog</nav><section class="prose" style="padding-top:14px"><h1>Lake levels blog</h1><p class="lead">Why lakes rise and fall, told with the daily readings.</p>{cards(posts)}</section></div>', crumbs=[('Blog', '/blog/')], day=posts[0]['date'])

@@ -38,3 +38,9 @@ Save one file as `data/blog/<slug>.html` and push. The top of `build/blog.py` sh
 - `data/recreation.json`: campgrounds, ramps and fish from Recreation.gov
 - `build/lakepage.py`, `build.py`, `systems.py`, `guides.py`, `states.py`: the pages
 - `build/facts.py`, `pools.py`, `process.py`, `rec.py`, `registry.py`: used once to collect the data. They need working files that are not in the repository.
+
+## Previewing scheduled posts
+
+Posts in `data/blog/` go live by themselves on their date. To see every scheduled post now: `ALL_POSTS=1 python3 build/build.py`, then `python3 build/check.py`. Build again without it before deploying by hand.
+
+Depths are in `data/depths.json` (feet, kind, source, link).
